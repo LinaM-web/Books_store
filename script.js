@@ -346,7 +346,7 @@ function sendToWhatsApp(e) {
         message += `📚 *الكتب المطلوبة:*\n${booksListText}\n`;
         message += `💰 *المجموع الكلي:* *${totalPrice.toLocaleString()} د.ج*`;
 
-        const phoneNumber = "21300000000"; // رقم الواتساب الخاص بك
+        const phoneNumber = "213657530889"; // رقم الواتساب الخاص بك
         const encodedMessage = encodeURIComponent(message);
         const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
 
