@@ -219,12 +219,11 @@ body {
 .hero-contain {
   background-image: url('images/back.jpg');
   background-repeat: no-repeat;
-  background-position: left center; /* تثبيت صورة الكتاب على اليسار كما في التصميم */
+  background-position: left center; /* تثبيت صورة الكتاب على اليسار */
   background-size: cover;
   min-height: 450px;
-  border-radius: 20px; /* حواف دائرية للسكشن مثل الصورة */
+  border-radius: 20px;
   
-  /* محاذاة المحتوى بالكامل للجهة اليمنى */
   display: flex;
   align-items: center;
   justify-content: flex-end; 
@@ -236,9 +235,9 @@ body {
   max-width: 450px;
   text-align: right;
   margin-left: auto;
-  background-color: rgba(75, 54, 96, 0.15); /* أو استخدمي لون آخر مثل rgba(74, 54, 96, 0.2) */
-  padding: 30px; /* مسافة داخلية لكي لا يلتصق النص بالحواف */
-  border-radius: 15px; /* انحناء الحواف */
+  background-color: rgba(75, 54, 96, 0.15); 
+  padding: 30px; 
+  border-radius: 15px; 
   backdrop-filter: blur(5px) ;
   box-shadow: 10px 10px 20px #4a3660;
 }
@@ -246,7 +245,7 @@ body {
 .hero-content h1 {
   font-size: 2.8rem;
   font-weight: bold;
-  color: #201333; /* لون بنفيجي دافئ مطابط للتصميم */
+  color: #201333; 
   margin-bottom: 15px;
   line-height: 0.8;
 }
@@ -272,7 +271,7 @@ body {
 
 .btn-books:hover {
   background-color: #140b22;
-  transform: translateY(-2px); /* تأثير رفع بسيط عند التمرير */
+  transform: translateY(-2px); 
 }
 
 /*  */
@@ -321,24 +320,24 @@ body {
   overflow-x: auto;
   scroll-behavior: smooth; /* حركة تمرير ناعمة */
   padding: 10px 5px;
-  scrollbar-width: none; /* إخفاء شريط التمرير للـ Firefox */
+  scrollbar-width: none; /*إخفاء شريط التمرير */
 }
 
-/* إخفاء شريط التمرير للـ Chrome/Safari */
+/* إخفاء شريط التمرير  */
 .slider-container::-webkit-scrollbar {
   display: none;
 }
 
 /* تصميم كارت الكتاب */
 .book-card {
-  min-width: 200px; /* العرض في الحاسوب */
+  min-width: 200px; 
   max-width: 200px;
   background-color: #e4d6ec;
   border-radius: 12px;
   padding: 12px;
   text-align: center;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
-  flex-shrink: 0; /* يمنع انكماش الكروت */
+  flex-shrink: 0; 
   transition: transform 0.3s ease;
 }
 
@@ -394,7 +393,7 @@ body {
   }
 
   .book-card {
-    min-width: 150px; /* تصغير عرض الكارت ليلائم شاشة الهاتف */
+    min-width: 150px; 
     max-width: 150px;
     padding: 8px;
   }
@@ -434,7 +433,7 @@ body {
 
 .pack-in {
   width: 100%;
-  padding: 80px; /* مسافة بسيطة حول السكشن */
+  padding: 80px; 
   box-sizing: border-box;
   background-color: #ffffff;
   margin: 0px;
@@ -464,12 +463,12 @@ body {
 .pack-contain {
   background-image: url('images/back1.jpg');
   background-repeat: no-repeat;
-  background-position: left center; /* تثبيت صورة الكتاب على اليسار كما في التصميم */
+  background-position: left center; 
   background-size: cover;
   min-height: 250px;
-  border-radius: 20px; /* حواف دائرية للسكشن مثل الصورة */
+  border-radius: 20px; 
   
-  /* محاذاة المحتوى بالكامل للجهة اليمنى */
+
   display: flex;
   align-items: center;
   justify-content: flex-end; 
@@ -483,9 +482,9 @@ body {
   max-width: 450px;
   text-align: right; 
   margin-left: auto;
-  background-color: rgba(75, 54, 96, 0.15); /* أو استخدمي لون آخر مثل rgba(74, 54, 96, 0.2) */
-  padding: 30px; /* مسافة داخلية لكي لا يلتصق النص بالحواف */
-  border-radius: 15px; /* انحناء الحواف */
+  background-color: rgba(75, 54, 96, 0.15); 
+  padding: 30px;
+  border-radius: 15px; 
   backdrop-filter: blur(5px) ;
   box-shadow: 10px 10px 20px #4a3660;
 }
@@ -493,7 +492,7 @@ body {
 .pack-content h1 {
   font-size: 2rem;
   font-weight: bold;
-  color: #140b22; /* لون بنفيجي دافئ مطابط للتصميم */
+  color: #140b22; 
   line-height: 1.0;
   text-decoration: double;
   text-shadow: 0px  0px  10px #cca2e7;
@@ -523,7 +522,7 @@ body {
 
 .btn-pack:hover {
   background-color: #140b22;
-  transform: translateY(-2px); /* تأثير رفع بسيط عند التمرير */
+  transform: translateY(-2px);
 }
 
 /*  */
@@ -542,11 +541,9 @@ body {
 
 
 /*  */
-
-
 .packaging-in {
   width: 100%;
-  padding: 80px; /* مسافة بسيطة حول السكشن */
+  padding: 80px; 
   box-sizing: border-box;
   margin: 0px;
   background-color: #ffffff;
@@ -576,12 +573,11 @@ body {
 .packaging-contain {
   background-image: url('images/back2.jpg');
   background-repeat: no-repeat;
-  background-position: left center; /* تثبيت صورة الكتاب على اليسار كما في التصميم */
+  background-position: left center; 
   background-size: cover;
   min-height: 250px;
-  border-radius: 20px; /* حواف دائرية للسكشن مثل الصورة */
+  border-radius: 20px;
   
-  /* محاذاة المحتوى بالكامل للجهة اليمنى */
   display: flex;
   align-items: center;
   justify-content: flex-end; 
@@ -595,9 +591,9 @@ body {
   max-width: 450px;
   text-align: right;
   margin-left: auto;
-  background-color: rgba(75, 54, 96, 0.15); /* أو استخدمي لون آخر مثل rgba(74, 54, 96, 0.2) */
-  padding: 30px; /* مسافة داخلية لكي لا يلتصق النص بالحواف */
-  border-radius: 15px; /* انحناء الحواف */
+  background-color: rgba(75, 54, 96, 0.15); 
+  padding: 30px;
+  border-radius: 15px; 
   backdrop-filter: blur(5px) ;
   box-shadow: 10px 10px 20px #4a3660;
 }
@@ -605,7 +601,7 @@ body {
 .packaging-content h1 {
   font-size: 2rem;
   font-weight: bold;
-  color: #140b22; /* لون بنفيجي دافئ مطابط للتصميم */
+  color: #140b22; 
   margin-bottom: 15px;
   line-height: 1.0;
 }
@@ -632,7 +628,7 @@ body {
 
 .btn-packaging:hover {
   background-color: #140b22;
-  transform: translateY(-2px); /* تأثير رفع بسيط عند التمرير */
+  transform: translateY(-2px); 
 }
 /*  */
 
@@ -656,10 +652,6 @@ body {
 
 
 /*  */
-
-
-
-
 .footer {
   background: linear-gradient(#7f529c ,#e4bcff ) ;
   padding: 40px 0 0 0;
@@ -742,7 +734,6 @@ body {
   font-size: 1.2rem;
 }
 
-/* نموذج النشرة البريدية */
 .newsletter-form {
   display: flex;
   background-color: #ffffff;
@@ -793,9 +784,6 @@ body {
     gap: 25px;
   }
 }
-
-
-
 /*  */
 
 
@@ -820,7 +808,6 @@ body {
   margin-bottom: 15px;
 }
 
-/* أزرار التصفية والفلترة */
 .filter-categories {
   display: flex;
   justify-content: center;
@@ -845,10 +832,9 @@ body {
   color: #ffffff;
 }
 
-/* شبكة الكتب (Desktop Default: 4 عناصر في السطر) */
 .shop-books-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, 1fr); /* اربع عناصر في السطر */
   gap: 20px;
 }
 /*
@@ -865,14 +851,10 @@ body {
 
 
 
-
-
-
-
 .shop-card{
-background-color: #e8d8f0; /* نفس لون خلفية البطاقة */
-  border-radius: 16px;        /* انحناء حواف البطاقة الخارجية */
-  padding: 10px;              /* الهامش الداخلي */
+background-color: #e8d8f0; 
+  border-radius: 16px;      
+  padding: 10px;              
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -882,13 +864,12 @@ background-color: #e8d8f0; /* نفس لون خلفية البطاقة */
 
 .shop-card img {
   width: 100%;
-  aspect-ratio: 1 / 1.25;    /* نسبة مستطيلة ثابتة ومناسبة لأغلفة الكتب */
+  aspect-ratio: 1 / 1.25;   
   
-  /* التعديل الجوهري: */
-  object-fit: cover;       /* يضمن ظهور غلاف الكتاب كاملاً 100% دون قَطْع أو تشويه */
-  background-color: #d8c2e5; /* لون خلفية خفيف ومريح داخل إطار الصورة في حال كانت أبعاد بعض الكتب مختلفة */
+  object-fit: cover;      
+  background-color: #d8c2e5;
   
-  border-radius: 12px;       /* انحناء زوايا إطار الصورة */
+  border-radius: 12px;      
   display: block;
   margin-bottom: 12px;
 }
@@ -973,7 +954,6 @@ background-color: #e8d8f0; /* نفس لون خلفية البطاقة */
 
 
 
-/* --- السلة المنبثقة (Cart Drawer) --- */
 .cart-overlay, .modal-overlay {
 position: fixed;
 width: 100vw;
@@ -995,7 +975,7 @@ left: 0;
 position: fixed;
   margin-left: 50%;
 top: 50%;  transform: translate(-50%, -50%);
-  width: calc(100% - 32px); /* ترك مسافة أمان 16px من كل جانب */
+  width: calc(100% - 32px); 
   max-width: 400px;
   max-height: 80vh;
   background: #ffffff;
@@ -1148,82 +1128,16 @@ flex: 1.4;
 
 
 
-
-
-
-
-
-
-
-/* --- نافذة ادخال البيانات --- */
-/*
-.modal-content {
-  position: absolute;
-  top: 50%; left: 50%;
-  transform: translate(-50%, -50%);
-  background: #c70d0d;
-  padding: 20px;
-  border-radius: 10px;
-  width: 90%; max-width: 400px;
-}
-*/
-
-/*
-.modal-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 15px;
-}
-
-.modal-header h3 { color: #333; }
-
-.modal-header .close-modal-btn { color: #333; }
-
-
-
-
-.form-group { margin-bottom: 12px; }
-
-.form-group label { display: block; margin-bottom: 4px; font-size: 0.9rem; }
-
-.form-group input {
-  width: 100%; padding: 8px;
-  border: 1px solid #ccc; border-radius: 5px;
-}
-
-*/
-/*
-.whatsapp-submit-btn {
-  width: 100%; padding: 10px;
-  background: #25d366; color: white;
-  font-weight: bold; border: none;
-  border-radius: 6px; cursor: pointer; margin-top: 10px;
-}
-
-*/
-
-
-
-
-
-
-
-
-
-
-
 /* الحاوية الرئيسية لواجهة إتمام الطلب */
 .checkout-body {
     display: flex;
     flex-direction: column;
     height: 85vh;
-    max-height: 85vh; /* أقصى ارتفاع للنافذة المنبثقة لا يتجاوز الشاشة */
+    max-height: 85vh; 
     background: #ffffff;
     overflow: hidden;
 }
 
-/* اجعل الـ form يأخذ خصائص الفليكس ليوزع العناصر بدقة */
 #checkoutForm {
     display: flex;
     flex-direction: column;
@@ -1239,7 +1153,6 @@ flex: 1.4;
     font-size: 1.1rem;
 }
 
-/* القسم الأوسط (الحقول والملخص) - هو الوحيد القابل للتمرير */
 .checkout-scrollable-content {
     flex-grow: 1;
     overflow-y: auto;
@@ -1248,7 +1161,6 @@ flex: 1.4;
     background-color: #fcfcfc;
 }
 
-/* تصميم حقول الإدخال بشكل أرقى وأحدث */
 .form-group {
     margin-bottom: 15px;
 }
@@ -1272,7 +1184,7 @@ flex: 1.4;
     outline: none;
     transition: all 0.3s ease;
     background: #fff;
-    box-sizing: border-box; /* لضمان عدم خروج الحقول عن الإطار */
+    box-sizing: border-box; 
 }
 
 .form-group input:focus,
@@ -1287,7 +1199,7 @@ flex: 1.4;
     min-height: 70px;
 }
 
-/* صندوق ملخص الطلبية المصغر بتصميم عصري */
+/* صندوق ملخص الطلبية المصغر   */
 .order-summary-box {
     background: #f4f1f8;
     border: 1px solid #e2dbec;
@@ -1322,7 +1234,7 @@ flex: 1.4;
     font-size: 0.95rem;
 }
 
-/* الفوتر والأزرار السفلية (ثابتة تماماً في الأسفل) */
+/* الفوتر والأزرار السفلية */
 .checkout-actions {
     flex-shrink: 0;
     display: flex;
@@ -1363,5 +1275,3 @@ flex: 1.4;
 .whatsapp-submit-btn:hover {
   background-color: #160a24;
 }
-
-

@@ -210,7 +210,7 @@ function renderOrderSummary() {
   const listContainer = document.getElementById('summaryItemsList');
   const totalEl = document.getElementById('summaryTotalPrice');
   
-  if (!listContainer || !totalEl) return;
+  if (!listContainer || !totalEl) return;  
 
   listContainer.innerHTML = '';
   let totalPrice = 0;
@@ -270,7 +270,7 @@ function sendToWhatsApp(e) {
             });
         }
 
-        // بناء نص الرسالة
+        // بناء  الرسالة
         let message = `🛍️ *طلب جديد من المتجر* 🛍️\n\n`;
         message += `👤 *معلومات الزبون:*\n`;
         message += `▪️ *الاسم:* ${name}\n`;
